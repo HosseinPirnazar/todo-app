@@ -1,0 +1,6 @@
+C:\Users\hhhhh\Desktop\hossein\TODO\TODO\bin\Debug\TODO.exe.config
+C:\Users\hhhhh\Desktop\hossein\TODO\TODO\obj\Debug\TODO.csprojResolveAssemblyReference.cache
+C:\Users\hhhhh\Desktop\hossein\TODO\TODO\bin\Debug\TODO.exe
+C:\Users\hhhhh\Desktop\hossein\TODO\TODO\bin\Debug\TODO.pdb
+C:\Users\hhhhh\Desktop\hossein\TODO\TODO\obj\Debug\TODO.exe
+C:\Users\hhhhh\Desktop\hossein\TODO\TODO\obj\Debug\TODO.pdb
